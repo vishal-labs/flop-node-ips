@@ -1,0 +1,8 @@
+node_modules/
+vendor/
+data/
+output/
+logs/
+*.tar.gz
+.DS_Store
+cache/
